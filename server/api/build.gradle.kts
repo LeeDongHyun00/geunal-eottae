@@ -4,7 +4,7 @@ import org.springframework.boot.gradle.plugin.SpringBootPlugin
 plugins {
     kotlin("jvm") version "2.3.21"
     kotlin("plugin.spring") version "2.3.21"
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
 }
 
@@ -37,7 +37,7 @@ dependencies {
     implementation("com.nimbusds:nimbus-jose-jwt:10.10")
     // Nor the AWS SDK; it signs the backup upload and download URLs for any S3-compatible store (protocol §10). The
     // presigner needs no HTTP client, and the API's own HEAD and DELETE calls go through the JDK's URL connection.
-    implementation(platform("software.amazon.awssdk:bom:2.56.0"))
+    implementation(platform("software.amazon.awssdk:bom:2.59.10"))
     implementation("software.amazon.awssdk:s3") {
         exclude(group = "software.amazon.awssdk", module = "netty-nio-client")
         exclude(group = "software.amazon.awssdk", module = "apache-client")
