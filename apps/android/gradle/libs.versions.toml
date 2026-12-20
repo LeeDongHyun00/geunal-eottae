@@ -4,24 +4,24 @@
 # version) and AGP up to 9.3.x, so AGP stays on 9.3 until Kotlin's table moves.
 agp = "9.3.3"
 kotlin = "2.4.21"
-ktlint-gradle = "14.2.0"
+ktlint-gradle = "15.0.1"
 # Gradle Play Publisher: `make release-android` sends the signed bundle to the internal track (infra/release/README.md).
-play-publisher = "4.1.1"
+play-publisher = "4.1.2"
 # The revision scripts/tool.sh android-ndk pins (r28c). AGP strips the core's libraries with its llvm-strip.
 ndk = "28.2.13676358"
 compileSdk = "37"
 minSdk = "26"
 targetSdk = "36"
 
-compose-bom = "2026.09.00"
+compose-bom = "2026.12.00"
 androidx-activity = "1.13.0"
 androidx-annotation = "1.11.0"
 # 1.1.0 is the last stable release; the prompt asks for a biometric or the screen lock (m1.md §4 "기기 인증").
-androidx-biometric = "1.1.0"
+androidx-biometric = "1.4.0"
 androidx-browser = "1.10.0"
-androidx-core = "1.19.1"
+androidx-core = "1.20.0"
 # BiometricPrompt runs in a FragmentActivity.
-androidx-fragment = "1.9.1"
+androidx-fragment = "1.9.2"
 androidx-lifecycle = "2.11.0"
 androidx-navigation3 = "1.2.0"
 androidx-test-core = "1.7.0"
